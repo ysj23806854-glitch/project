@@ -1,0 +1,6 @@
+{
+  "name": "새빛시 입지 탐구실",
+  "description": "학생이 친근한 AI 도시계획가 토리를 가르치며 공공시설 최적 입지를 선정하고, 다양한 이해관계자의 반론에 맞서 토론하는 탐구 수업 웹앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
